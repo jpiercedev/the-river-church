@@ -48,13 +48,13 @@ export default function Events() {
                   </dl>
                 </div>
               )}
-              <p className="event-venue">
+              {!event.notice && <p className="event-venue">
                 <b>{event.venue}</b>
                 <br />
                 {event.address}
-              </p>
+              </p>}
               <SmartLink className="text-link event-details-link" href={`/events/${event.slug}`}>
-                View Event Details
+                {event.notice ? "View Schedule" : "View Event Details"}
                 <span className="visually-hidden"> for {event.title}</span>
               </SmartLink>
               {event.registration && (

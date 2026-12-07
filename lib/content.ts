@@ -19,6 +19,8 @@ import ladiesNight from "@/assets/ladies-night.webp";
 import powerForce from "@/assets/power-force-october-25.png";
 import ironMenConference from "@/assets/iron-men-conference-december-2026.png";
 import christmasRollerSkating from "@/assets/christmas-roller-skating-party-2026.png";
+import christmasEveService from "@/assets/christmas-eve-service-2026.jpg";
+import holidaySchedule from "@/assets/holiday-schedule-2026.jpg";
 import debbieWinkler from "@/assets/debbie-winkler.png";
 
 export type NavItem = { label: string; href: string };
@@ -104,6 +106,7 @@ export type ChurchEvent = {
   expectations?: { title: string; body: string }[];
   registration?: NavItem;
   archived?: boolean;
+  notice?: boolean;
   venue: string;
   address: string;
   schedule?: {
@@ -223,6 +226,32 @@ export const events: {
         "$7 per person includes skates, all-you-can-eat pizza, and soda. All are welcome!",
       venue: "Skate City",
       address: "2211 36th Street N, Wisconsin Rapids, WI 54494",
+    },
+    {
+      slug: "christmas-eve-service-2026",
+      image: christmasEveService,
+      imageAlt:
+        "Christmas Eve Service at The River Church, Thursday, December 24 at 6:00 PM. No Wednesday service on December 23.",
+      date: "Thursday, December 24, 2026 · 6:00 PM",
+      title: "Christmas Eve Service",
+      body:
+        "You, your family and friends are invited to spend Christmas Eve at The River Church! Come worship with us and take time to reflect on the birth of Jesus and the hope we have in Him. Luke 2:11 reminds us why we celebrate: a Savior is born. Whether you call The River home or this is your first time with us, we’d love to see you. All are welcome!",
+      details: "There will be no Wednesday evening service on December 23.",
+      venue: site.name,
+      address: site.address.full,
+    },
+    {
+      slug: "holiday-schedule-2026",
+      notice: true,
+      image: holidaySchedule,
+      imageAlt:
+        "The River Church holiday schedule: no Monday night prayer meeting December 28 and no Wednesday evening service December 30.",
+      date: "December 28 & 30, 2026",
+      title: "Holiday Schedule",
+      body:
+        "River Church family, we’re taking a short break from our midweek gatherings over the holidays. There will be no Monday night prayer meeting on December 28 and no Wednesday evening service on December 30. We hope you’ll enjoy some time with your family and friends, take a moment to rest and reconnect, and rejoice in the hope we have in Jesus. We’re grateful for our church family and look forward to worshiping with you again!",
+      venue: site.name,
+      address: site.address.full,
     },
   ],
 };
