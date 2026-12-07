@@ -103,6 +103,7 @@ export type ChurchEvent = {
   speakers?: string;
   expectations?: { title: string; body: string }[];
   registration?: NavItem;
+  archived?: boolean;
   venue: string;
   address: string;
   schedule?: {
@@ -142,6 +143,7 @@ export const events: {
     },
     {
       slug: "iron-men-conference-2026",
+      archived: true,
       image: ironMenConference,
       imageAlt:
         "Iron Men Men’s Conference — Iron Sharpens Iron, Proverbs 27:17. December 4–6, 2026 at The River Church in Wisconsin Rapids.",
