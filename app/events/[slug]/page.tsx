@@ -44,11 +44,11 @@ export default async function EventPage({ params }: EventPageProps) {
           <Image src={event.image} alt={event.imageAlt} fill priority sizes="(max-width: 860px) 100vw, 50vw" />
         </div>
         <div className="event-page-hero-copy">
-          <p className="eyebrow">Upcoming Event</p>
+          <p className="eyebrow">{event.archived ? "Past Event" : "Upcoming Event"}</p>
           <p className="event-page-date">{event.date}</p>
           <h1>{event.title}</h1>
           <p>{event.body}</p>
-          {event.registration && (
+          {!event.archived && event.registration && (
             <SmartLink className="btn btn-blue event-page-register" href={event.registration.href}>
               {event.registration.label}
               <span className="visually-hidden"> for {event.title} (opens in a new tab)</span>
@@ -99,14 +99,14 @@ export default async function EventPage({ params }: EventPageProps) {
         </div>
 
         <aside className="event-page-aside">
-          <p className="eyebrow">Join Us</p>
+          <p className="eyebrow">{event.archived ? "Archive" : "Join Us"}</p>
           <h2>Event Details</h2>
           <dl>
             <div><dt>When</dt><dd>{event.date}</dd></div>
             <div><dt>Where</dt><dd><strong>{event.venue}</strong><br />{event.address}</dd></div>
             {event.details && <div><dt>Good to Know</dt><dd>{event.details}</dd></div>}
           </dl>
-          {event.registration && <SmartLink className="btn btn-blue" href={event.registration.href}>{event.registration.label}</SmartLink>}
+          {!event.archived && event.registration && <SmartLink className="btn btn-blue" href={event.registration.href}>{event.registration.label}</SmartLink>}
         </aside>
       </section>
     </>
