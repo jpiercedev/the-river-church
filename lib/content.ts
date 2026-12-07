@@ -154,7 +154,7 @@ export const events: {
         href: "https://theriverchurchinc.brushfire.com/ironmenmensconference/639446",
       },
       body:
-        "This IRON MEN Conference will be a powerful weekend calling men to be strengthened in Christ, sharpened through brotherhood, and equipped to courageously impact their families, communities, and the Kingdom.",
+        "The IRON MEN Conference was a weekend calling men to be strengthened in Christ, sharpened through brotherhood, and equipped to courageously impact their families, communities, and the Kingdom.",
       details: "A full weekend of worship, teaching, ministry, food, and brotherhood.",
       speakers:
         "Hosted by Pastor Kevin Bishop, with Pastor Luis Pizarro, Minister Marco Ledesma, and Rev. Daniel Tedtman.",
