@@ -103,6 +103,7 @@ export type ChurchEvent = {
   speakers?: string;
   expectations?: { title: string; body: string }[];
   registration?: NavItem;
+  archived?: boolean;
   venue: string;
   address: string;
   schedule?: {
@@ -142,6 +143,7 @@ export const events: {
     },
     {
       slug: "iron-men-conference-2026",
+      archived: true,
       image: ironMenConference,
       imageAlt:
         "Iron Men Men’s Conference — Iron Sharpens Iron, Proverbs 27:17. December 4–6, 2026 at The River Church in Wisconsin Rapids.",
@@ -152,7 +154,7 @@ export const events: {
         href: "https://theriverchurchinc.brushfire.com/ironmenmensconference/639446",
       },
       body:
-        "This IRON MEN Conference will be a powerful weekend calling men to be strengthened in Christ, sharpened through brotherhood, and equipped to courageously impact their families, communities, and the Kingdom.",
+        "The IRON MEN Conference was a weekend calling men to be strengthened in Christ, sharpened through brotherhood, and equipped to courageously impact their families, communities, and the Kingdom.",
       details: "A full weekend of worship, teaching, ministry, food, and brotherhood.",
       speakers:
         "Hosted by Pastor Kevin Bishop, with Pastor Luis Pizarro, Minister Marco Ledesma, and Rev. Daniel Tedtman.",
