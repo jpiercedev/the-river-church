@@ -12,7 +12,7 @@ export default function Events() {
       <h2>{events.heading}</h2>
 
       <div className="events-grid">
-        {events.items.filter((event) => !event.archived && event.slug !== "next-generation-power-force" && event.slug !== "christmas-eve-service-2026").map((event) => (
+        {events.items.filter((event) => !event.archived && event.slug !== "next-generation-power-force" && event.slug !== "christmas-eve-service-2026" && event.slug !== "holiday-schedule-2026").map((event) => (
           <article className="event-card" key={event.title}>
             <div className="event-media" style={{ aspectRatio: `${event.image.width} / ${event.image.height}` }}>
               <Image
